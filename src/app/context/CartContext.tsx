@@ -34,7 +34,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
   );
 }
 
-// ✅ Custom hook (MUST HAVE)
+// Custom hook (MUST HAVE)
 export function useCart() {
   const context = useContext(CartContext);
   if (!context) {
